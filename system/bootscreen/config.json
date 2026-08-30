@@ -1,0 +1,4 @@
+{
+    "enabled": true,
+    "preload_mode": "dynamic_thread"
+}
